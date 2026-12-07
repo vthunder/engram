@@ -6,6 +6,8 @@
 |-----------|------------|
 | ![Dashboard showing engram counts, recent memories, and API health](docs/screenshots/engram-dash.png) | ![Graph view showing engram and entity nodes connected by relationships](docs/screenshots/engram-graph.png) |
 
+**Status: experiment.** I built this in 2025 to learn how agent harnesses, tools and memory work. It is not maintained and not production code.
+
 ## The Problem
 
 AI agents are stateless. When a bot conversation ends, every observation, preference, and decision it accumulated is gone. Naive solutions make this worse: storing raw messages and doing keyword search gives you a log, not a memory. Flat embeddings + cosine similarity retrieves what *matches* your query, not what's *relevant* to it.
